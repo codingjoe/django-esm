@@ -72,7 +72,7 @@ Finally, add the import map to your base template:
 <html lang="en">
 <head>
   <script type="importmap">{% importmap %}</script>
-  <title>Django ESM is awesome!</title>
+  <title>Django ESM is great!</title>
 </head>
 </html>
 ```
@@ -98,7 +98,7 @@ python manage.py runserver
 By default, every package [entry point](https://nodejs.org/api/packages.html#package-entry-points)
 ends up in the import map.
 Pass `--treeshake` to drop entry points that are not reachable from your
-project's own entry points, keeping only the outputs actually imported:
+project's own entry points, keeping only the outputs you import:
 
 ```bash
 python manage.py esm --watch --treeshake
